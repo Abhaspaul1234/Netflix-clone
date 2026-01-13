@@ -446,6 +446,9 @@ footer {
 .Questions span {
   text-decoration: underline;
 }
+.Questions span a {
+  cursor: pointer;
+}
 
 .page span {
   text-decoration: underline;
